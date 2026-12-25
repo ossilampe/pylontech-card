@@ -3,6 +3,8 @@
 A Home Assistant dashboard card for a **Pylontech battery stack**: big SoC bar, optional ESS minimum-SoC slider, every module with SoC / voltage / current / cell min-max / temperature, and the BMS values as tiles.
 *Deutsch weiter unten.*
 
+Developed by [ossilampe](https://github.com/ossilampe).
+
 <img src="images/preview.png" alt="Pylontech Card" width="640">
 
 Switches automatically between desktop (modules left, tiles right) and phone layout. Tap any value to open its entity. German and English.
